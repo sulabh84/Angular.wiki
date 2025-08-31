@@ -64,4 +64,9 @@ https://www.youtube.com/watch?v=ksablkcwKB0&list=PL7JmcZV0UQtVNlr8JrjNWzLPtVMjGH
   - <img width="915" height="209" alt="image" src="https://github.com/user-attachments/assets/735ffea6-df3d-4198-aa39-1da7db932c41" />
   - <img width="892" height="288" alt="image" src="https://github.com/user-attachments/assets/b899843b-a0f7-4ed6-bd8b-d5ba6b023dc2" />
 ### ------------------- Attribute Directives ------------------
-* dfsdf
+* NgClass
+  - first import NgClass or CommonModule then use
+  - <img width="874" height="235" alt="image" src="https://github.com/user-attachments/assets/7251ae54-211a-4c03-ba8a-8138562656d2" />
+  - <img width="925" height="287" alt="image" src="https://github.com/user-attachments/assets/59493a60-5779-455b-8e9c-e08691073ecb" />
+  - <img width="914" height="299" alt="image" src="https://github.com/user-attachments/assets/573a197c-33f4-464a-a33e-58c538476907" />
+  - <img width="924" height="395" alt="image" src="https://github.com/user-attachments/assets/baf87f97-211e-4ac7-b92d-f6749f85caf9" />
