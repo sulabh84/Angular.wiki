@@ -36,12 +36,16 @@ https://www.youtube.com/watch?v=ksablkcwKB0&list=PL7JmcZV0UQtVNlr8JrjNWzLPtVMjGH
     - <img width="516" height="397" alt="image" src="https://github.com/user-attachments/assets/826afb3d-4b04-4d0a-b356-f905fa6a29bc" />
     - <img width="276" height="135" alt="image" src="https://github.com/user-attachments/assets/23ccd5f0-f9c4-47c0-99da-d569013e5f1d" />
   - propertyBinding
-    - <img width="339" height="51" alt="image" src="https://github.com/user-attachments/assets/924454ce-7c91-4850-a3c1-d9a4faf05906" />
+    - <img width="838" height="128" alt="image" src="https://github.com/user-attachments/assets/7be9ad9b-edf0-4168-a7a6-449f8e7d59dc" />
   - event binding
-   
+    - <img width="913" height="191" alt="image" src="https://github.com/user-attachments/assets/02331bab-eb76-49d8-9253-b381d0b1c163" />
 * Two way data binding
   - using ngModel directive
-  
+  - first import the FormsModule
+    - <img width="336" height="165" alt="image" src="https://github.com/user-attachments/assets/22b7ea03-af37-49be-84e9-cc6159c9cdfb" />
+  - Map the field to tag
+    - <img width="355" height="210" alt="image" src="https://github.com/user-attachments/assets/9a9682bf-12c7-45d9-a15f-ab42b74aa8c3" />
+
 * Install the Bootstrap 
   - go to npmjs.com
   - search for bootstrap
@@ -51,5 +55,3 @@ https://www.youtube.com/watch?v=ksablkcwKB0&list=PL7JmcZV0UQtVNlr8JrjNWzLPtVMjGH
     + add the link of bootstrap in angular.json inside "styles" array
     + folder will be like "./node_modules/bootstrap/dist/css/bootstrap.min.css"
     + whenver made changes to angular.json then restart the application
-
-  - Interpolation
