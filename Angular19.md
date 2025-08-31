@@ -6,18 +6,18 @@ https://www.youtube.com/watch?v=ksablkcwKB0&list=PL7JmcZV0UQtVNlr8JrjNWzLPtVMjGH
   - "npm install -g @angular/cli"
   - Check after install -> "ng v"
 * Create a project
-  "ng new <project_name>"
-    CSS - select press enter
-    Server side rendering - N since we dont need it as of now
+  - ```ng new <project_name>```
+  - CSS - select press enter
+  - Server side rendering - N since we dont need it as of now
 * Check package on npmjs.com
-  like latest version, who developed it
+  - like latest version, who developed it
 * Files:
-  package.json - it has all the package related information
-  angular.json - it has all the configuration of the angular application
-  	It points to the the main file as index.html
-  	   And index.html has a tag called "<app-root>"
-    It also has main.ts file
-       it is starting point of our application
+  - package.json - it has all the package related information
+  - angular.json - it has all the configuration of the angular application
+  	+ It points to the the main file as index.html
+  	  # And index.html has a tag called "<app-root>"
+  - It also has main.ts file
+        + it is starting point of our application
     
 ### ------------------------- Component ------------------------
 By default all the component are "Standalone" from angular 19 onwards
