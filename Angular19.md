@@ -55,3 +55,8 @@ https://www.youtube.com/watch?v=ksablkcwKB0&list=PL7JmcZV0UQtVNlr8JrjNWzLPtVMjGH
     + add the link of bootstrap in angular.json inside "styles" array
     + folder will be like "./node_modules/bootstrap/dist/css/bootstrap.min.css"
     + whenver made changes to angular.json then restart the application
+### ------------------- Structural Directives ------------------
+* first import NgIf then use it
+  - <img width="829" height="332" alt="image" src="https://github.com/user-attachments/assets/d55aa0ad-d956-4277-abd9-1ccbf3ba8b56" />
+  - <img width="866" height="381" alt="image" src="https://github.com/user-attachments/assets/3098d46a-21d2-486f-b88b-fd53cb4fe098" />
+  - 
