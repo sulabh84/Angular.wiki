@@ -20,15 +20,15 @@ https://www.youtube.com/watch?v=ksablkcwKB0&list=PL7JmcZV0UQtVNlr8JrjNWzLPtVMjGH
         - it is starting point of our application
     
 ### ------------------------- Component ------------------------
-By default all the component are "Standalone" from angular 19 onwards
-create a folder "component"
-then open terminal and type command "ng generate component <name>" or shortcut "ng g c <name>"
-@Component - this is component decorator
-Run -> "ng serve"
+* By default all the component are "Standalone" from angular 19 onwards
+* create a folder "component"
+* then open terminal and type command "ng generate component <name>" or shortcut "ng g c <name>"
+* @Component - this is component decorator
+* Run -> "ng serve"
 
-How to create single file component?
- use template inside @Component for writing html in ts file
- user styles inside @Component for writing CSS data
+* How to create single file component?
+ - use template inside @Component for writing html in ts file
+ - user styles inside @Component for writing CSS data
 
 ### ------------------------- Data Binding ---------------------
 * One way data binding
