@@ -70,3 +70,7 @@ https://www.youtube.com/watch?v=ksablkcwKB0&list=PL7JmcZV0UQtVNlr8JrjNWzLPtVMjGH
   - <img width="925" height="287" alt="image" src="https://github.com/user-attachments/assets/59493a60-5779-455b-8e9c-e08691073ecb" />
   - <img width="914" height="299" alt="image" src="https://github.com/user-attachments/assets/573a197c-33f4-464a-a33e-58c538476907" />
   - <img width="924" height="395" alt="image" src="https://github.com/user-attachments/assets/baf87f97-211e-4ac7-b92d-f6749f85caf9" />
+* NgStyle
+  - <img width="910" height="256" alt="image" src="https://github.com/user-attachments/assets/3dda158a-33e8-42c3-8f86-bc56836b86ef" />
+  - <img width="910" height="288" alt="image" src="https://github.com/user-attachments/assets/439d8895-fbeb-480c-922f-01d593f2acfe" />
+  - <img width="924" height="322" alt="image" src="https://github.com/user-attachments/assets/0f0e9fa4-2452-43f0-9272-ccb650554015" />
