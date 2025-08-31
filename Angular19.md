@@ -33,8 +33,12 @@ How to create single file component?
 ### ------------------------- Data Binding ---------------------
 * One way data binding
   - interpolation
+    - <img width="516" height="397" alt="image" src="https://github.com/user-attachments/assets/826afb3d-4b04-4d0a-b356-f905fa6a29bc" />
+    - <img width="276" height="135" alt="image" src="https://github.com/user-attachments/assets/23ccd5f0-f9c4-47c0-99da-d569013e5f1d" />
   - propertyBinding
+    - <img width="339" height="51" alt="image" src="https://github.com/user-attachments/assets/924454ce-7c91-4850-a3c1-d9a4faf05906" />
   - event binding
+   
 * Two way data binding
   - using ngModel directive
   
@@ -47,4 +51,5 @@ How to create single file component?
     + add the link of bootstrap in angular.json inside "styles" array
     + folder will be like "./node_modules/bootstrap/dist/css/bootstrap.min.css"
     + whenver made changes to angular.json then restart the application
-  - 
+
+  - Interpolation
