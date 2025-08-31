@@ -59,4 +59,9 @@ https://www.youtube.com/watch?v=ksablkcwKB0&list=PL7JmcZV0UQtVNlr8JrjNWzLPtVMjGH
 * first import NgIf then use it
   - <img width="829" height="332" alt="image" src="https://github.com/user-attachments/assets/d55aa0ad-d956-4277-abd9-1ccbf3ba8b56" />
   - <img width="866" height="381" alt="image" src="https://github.com/user-attachments/assets/3098d46a-21d2-486f-b88b-fd53cb4fe098" />
-  - 
+* first import NgFor then use it
+  - <img width="908" height="266" alt="image" src="https://github.com/user-attachments/assets/1438ad45-420a-42e2-b53c-c69a6d89b4fa" />
+  - <img width="915" height="209" alt="image" src="https://github.com/user-attachments/assets/735ffea6-df3d-4198-aa39-1da7db932c41" />
+  - <img width="892" height="288" alt="image" src="https://github.com/user-attachments/assets/b899843b-a0f7-4ed6-bd8b-d5ba6b023dc2" />
+### ------------------- Attribute Directives ------------------
+* dfsdf
