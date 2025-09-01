@@ -88,4 +88,14 @@ https://www.youtube.com/watch?v=ksablkcwKB0&list=PL7JmcZV0UQtVNlr8JrjNWzLPtVMjGH
 * Question: do we use *Ngif/*NgFor or @If/@For?
 * Ans: we need to use @If/@For because nothing is needed to be imported
 ### ------------------- Signal ------------------
-* sdfsdf
+* Angular team moving for "Zoneless". nothing to be rerendered but till 19, its a excremental feature
+* Signal is used to check if some value is changed
+* <img width="819" height="266" alt="image" src="https://github.com/user-attachments/assets/66a4fdb8-14ee-49c5-895c-672db85c582c" />
+* <img width="903" height="367" alt="image" src="https://github.com/user-attachments/assets/32f5d292-be3f-45e6-90f5-75681f7f88ac" />
+* disable changeDetection, so changes will be reflected to UI
+  - <img width="898" height="385" alt="image" src="https://github.com/user-attachments/assets/487321f8-6466-44d1-a0bd-090ae75f6844" />
+  - Signal can reflect the value change
+  - <img width="841" height="404" alt="image" src="https://github.com/user-attachments/assets/1d5675e6-3e5b-4aa3-9662-7c109020ea45" />
+  - <img width="911" height="399" alt="image" src="https://github.com/user-attachments/assets/9c3f76a2-ffd6-4128-91c0-45de46fc4dda" />
+### ------------------- Linked Signal (New in Angular 19) ------------------
+* 
