@@ -76,4 +76,13 @@ https://www.youtube.com/watch?v=ksablkcwKB0&list=PL7JmcZV0UQtVNlr8JrjNWzLPtVMjGH
   - <img width="924" height="322" alt="image" src="https://github.com/user-attachments/assets/0f0e9fa4-2452-43f0-9272-ccb650554015" />
 ### ------------------- Control Flow statement ------------------
 * Angular 17 version, we got these
-* 
+* nothing needs to import for these, these are available by default to use
+* @If
+  - <img width="916" height="381" alt="image" src="https://github.com/user-attachments/assets/81e6f34e-b0f0-4ac7-bc78-e68c9d78c96c" />
+  - <img width="929" height="412" alt="image" src="https://github.com/user-attachments/assets/c8799d15-5064-4eb1-9300-f5fb84023235" />
+  - <img width="914" height="420" alt="image" src="https://github.com/user-attachments/assets/d96fefca-ae87-46de-af4f-ad801e83cf70" />
+  - <img width="320" height="182" alt="image" src="https://github.com/user-attachments/assets/6c26175c-bef3-498c-9fce-bd15cb6564ac" />
+* @For
+  - <img width="910" height="415" alt="image" src="https://github.com/user-attachments/assets/96ff8087-d939-44c9-8ecc-ce87663e8501" />
+  - <img width="919" height="427" alt="image" src="https://github.com/user-attachments/assets/63e05a57-0c42-4000-a8a4-fe62efe829fb" />
+  - fsdfd
