@@ -25,7 +25,7 @@ https://www.youtube.com/watch?v=cnnSVnInBgw&list=PL7JmcZV0UQtVNlr8JrjNWzLPtVMjGH
 * create a folder "component"
 * then open terminal and type command "ng generate component <name>" or shortcut "ng g c <name>"
 * @Component - this is component decorator
-* Run -> "ng serve"
+* Run -> ```ng serve``` or ```ng serve --port 4209```
 
 * How to create single file component?
  - use template inside @Component for writing html in ts file
@@ -107,3 +107,6 @@ https://www.youtube.com/watch?v=cnnSVnInBgw&list=PL7JmcZV0UQtVNlr8JrjNWzLPtVMjGH
 * First add provideHttpClient
   - <img width="548" height="224" alt="image" src="https://github.com/user-attachments/assets/fac11e2a-7b82-427d-a566-3ee32e73fef4" />
 * <img width="914" height="418" alt="image" src="https://github.com/user-attachments/assets/725bfd5f-3943-49f4-ae29-a30949c4d1ac" />
+* <img width="1321" height="544" alt="image" src="https://github.com/user-attachments/assets/44ace183-5d0b-49c6-99be-0b029b355a5f" />
+### - Post Api Call Integration
+* erw
