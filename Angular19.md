@@ -85,4 +85,7 @@ https://www.youtube.com/watch?v=ksablkcwKB0&list=PL7JmcZV0UQtVNlr8JrjNWzLPtVMjGH
 * @For
   - <img width="910" height="415" alt="image" src="https://github.com/user-attachments/assets/96ff8087-d939-44c9-8ecc-ce87663e8501" />
   - <img width="919" height="427" alt="image" src="https://github.com/user-attachments/assets/63e05a57-0c42-4000-a8a4-fe62efe829fb" />
-  - fsdfd
+* Question: do we use *Ngif/*NgFor or @If/@For?
+* Ans: we need to use @If/@For because nothing is needed to be imported
+### ------------------- Signal ------------------
+* sdfsdf
