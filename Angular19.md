@@ -115,4 +115,9 @@ https://www.youtube.com/watch?v=cnnSVnInBgw&list=PL7JmcZV0UQtVNlr8JrjNWzLPtVMjGH
 * <img width="1060" height="396" alt="image" src="https://github.com/user-attachments/assets/69d6e276-cc65-4b82-ba87-650e81024cba" />
 ### - Put Api Call Integration
 ### - Delete Api Call Integration
-### - Resouce Api in Angular
+### - Resouce Api in Angular (New in Angular 19)
+### - Put Api Call Integration
+### - Life Cycle Events of Component in Angular
+* these are the functions in Component that are automatically get called
+* <img width="940" height="593" alt="image" src="https://github.com/user-attachments/assets/47c513dc-c161-4fbf-814a-6db8e722438c" />
+* sdfd
