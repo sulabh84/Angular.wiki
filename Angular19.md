@@ -129,4 +129,4 @@ https://www.youtube.com/watch?v=cnnSVnInBgw&list=PL7JmcZV0UQtVNlr8JrjNWzLPtVMjGH
 * ngAfterViewInit() - after any child component view started
 * ngAfterViewChecked() - after all child component view is done and checked
 * ngOnDestroy() - When Component is going to destroy. Triggered when other component is loaded
-
+* <img width="1094" height="290" alt="image" src="https://github.com/user-attachments/assets/9ddadb74-bffe-4fe8-b392-b0d37c599ba2" />
