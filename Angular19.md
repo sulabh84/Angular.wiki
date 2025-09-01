@@ -1,6 +1,6 @@
 https://www.youtube.com/watch?v=ksablkcwKB0&list=PL7JmcZV0UQtVNlr8JrjNWzLPtVMjGH_Z2&index=1
 
-### ------------------------- Initial ------------------------
+### - Initial 
 * Install nodeJs
 * Install agnular Cli
   - "npm install -g @angular/cli"
@@ -19,7 +19,7 @@ https://www.youtube.com/watch?v=ksablkcwKB0&list=PL7JmcZV0UQtVNlr8JrjNWzLPtVMjGH
   - It also has main.ts file
     - it is starting point of our application
     
-### ------------------------- Component ------------------------
+### - Component 
 * By default all the component are "Standalone" from angular 19 onwards
 * create a folder "component"
 * then open terminal and type command "ng generate component <name>" or shortcut "ng g c <name>"
@@ -30,7 +30,7 @@ https://www.youtube.com/watch?v=ksablkcwKB0&list=PL7JmcZV0UQtVNlr8JrjNWzLPtVMjGH
  - use template inside @Component for writing html in ts file
  - user styles inside @Component for writing CSS data
 
-### ------------------------- Data Binding ---------------------
+### - Data Binding 
 * One way data binding
   - interpolation
     - <img width="516" height="397" alt="image" src="https://github.com/user-attachments/assets/826afb3d-4b04-4d0a-b356-f905fa6a29bc" />
@@ -55,7 +55,7 @@ https://www.youtube.com/watch?v=ksablkcwKB0&list=PL7JmcZV0UQtVNlr8JrjNWzLPtVMjGH
     + add the link of bootstrap in angular.json inside "styles" array
     + folder will be like "./node_modules/bootstrap/dist/css/bootstrap.min.css"
     + whenver made changes to angular.json then restart the application
-### ------------------- Structural Directives ------------------
+### - Structural Directives 
 * first import NgIf then use it
   - <img width="829" height="332" alt="image" src="https://github.com/user-attachments/assets/d55aa0ad-d956-4277-abd9-1ccbf3ba8b56" />
   - <img width="866" height="381" alt="image" src="https://github.com/user-attachments/assets/3098d46a-21d2-486f-b88b-fd53cb4fe098" />
@@ -63,7 +63,7 @@ https://www.youtube.com/watch?v=ksablkcwKB0&list=PL7JmcZV0UQtVNlr8JrjNWzLPtVMjGH
   - <img width="908" height="266" alt="image" src="https://github.com/user-attachments/assets/1438ad45-420a-42e2-b53c-c69a6d89b4fa" />
   - <img width="915" height="209" alt="image" src="https://github.com/user-attachments/assets/735ffea6-df3d-4198-aa39-1da7db932c41" />
   - <img width="892" height="288" alt="image" src="https://github.com/user-attachments/assets/b899843b-a0f7-4ed6-bd8b-d5ba6b023dc2" />
-### ------------------- Attribute Directives ------------------
+### - Attribute Directives 
 * NgClass
   - first import NgClass or CommonModule then use
   - <img width="874" height="235" alt="image" src="https://github.com/user-attachments/assets/7251ae54-211a-4c03-ba8a-8138562656d2" />
@@ -74,7 +74,7 @@ https://www.youtube.com/watch?v=ksablkcwKB0&list=PL7JmcZV0UQtVNlr8JrjNWzLPtVMjGH
   - <img width="910" height="256" alt="image" src="https://github.com/user-attachments/assets/3dda158a-33e8-42c3-8f86-bc56836b86ef" />
   - <img width="910" height="288" alt="image" src="https://github.com/user-attachments/assets/439d8895-fbeb-480c-922f-01d593f2acfe" />
   - <img width="924" height="322" alt="image" src="https://github.com/user-attachments/assets/0f0e9fa4-2452-43f0-9272-ccb650554015" />
-### ------------------- Control Flow statement ------------------
+### - Control Flow statement 
 * Angular 17 version, we got these
 * nothing needs to import for these, these are available by default to use
 * @If
@@ -87,7 +87,7 @@ https://www.youtube.com/watch?v=ksablkcwKB0&list=PL7JmcZV0UQtVNlr8JrjNWzLPtVMjGH
   - <img width="919" height="427" alt="image" src="https://github.com/user-attachments/assets/63e05a57-0c42-4000-a8a4-fe62efe829fb" />
 * Question: do we use *Ngif/*NgFor or @If/@For?
 * Ans: we need to use @If/@For because nothing is needed to be imported
-### ------------------- Signal ------------------
+### - Signal 
 * Angular team moving for "Zoneless". nothing to be rerendered but till 19, its a excremental feature
 * Signal is used to check if some value is changed
 * <img width="819" height="266" alt="image" src="https://github.com/user-attachments/assets/66a4fdb8-14ee-49c5-895c-672db85c582c" />
@@ -97,5 +97,5 @@ https://www.youtube.com/watch?v=ksablkcwKB0&list=PL7JmcZV0UQtVNlr8JrjNWzLPtVMjGH
   - Signal can reflect the value change
   - <img width="841" height="404" alt="image" src="https://github.com/user-attachments/assets/1d5675e6-3e5b-4aa3-9662-7c109020ea45" />
   - <img width="911" height="399" alt="image" src="https://github.com/user-attachments/assets/9c3f76a2-ffd6-4128-91c0-45de46fc4dda" />
-### ------------------- Linked Signal (New in Angular 19) ------------------
+### - Linked Signal (New in Angular 19) 
 * 
