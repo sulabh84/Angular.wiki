@@ -109,4 +109,10 @@ https://www.youtube.com/watch?v=cnnSVnInBgw&list=PL7JmcZV0UQtVNlr8JrjNWzLPtVMjGH
 * <img width="914" height="418" alt="image" src="https://github.com/user-attachments/assets/725bfd5f-3943-49f4-ae29-a30949c4d1ac" />
 * <img width="1321" height="544" alt="image" src="https://github.com/user-attachments/assets/44ace183-5d0b-49c6-99be-0b029b355a5f" />
 ### - Post Api Call Integration
-* erw
+* Either use Constructor or inject to inject HttpClient object
+  - <img width="700" height="364" alt="image" src="https://github.com/user-attachments/assets/b4e7557f-cb0d-4ec5-ad72-b9f9fb712ebc" />
+* <img width="1038" height="246" alt="image" src="https://github.com/user-attachments/assets/93124610-7901-4397-b48e-88f384006ec5" />
+* <img width="1060" height="396" alt="image" src="https://github.com/user-attachments/assets/69d6e276-cc65-4b82-ba87-650e81024cba" />
+### - Put Api Call Integration
+### - Delete Api Call Integration
+### - Resouce Api in Angular
