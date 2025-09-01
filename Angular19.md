@@ -120,4 +120,12 @@ https://www.youtube.com/watch?v=cnnSVnInBgw&list=PL7JmcZV0UQtVNlr8JrjNWzLPtVMjGH
 ### - Life Cycle Events of Component in Angular
 * these are the functions in Component that are automatically get called
 * <img width="940" height="593" alt="image" src="https://github.com/user-attachments/assets/47c513dc-c161-4fbf-814a-6db8e722438c" />
-* sdfd
+* By default Constructor will be executed first then life cycle events
+* <img width="1012" height="548" alt="image" src="https://github.com/user-attachments/assets/7994b9e2-7f1b-4dfa-b90f-d3a33ed50271" />
+* <img width="196" height="168" alt="image" src="https://github.com/user-attachments/assets/128949b6-ac48-4bdd-9076-5f666cba16cd" />
+* ngOnInit() - on initialization of the component
+* ngAfterContentInit() -  after external content like images load started
+* ngAfterContentChecked() - after external content fully loaded
+* ngAfterViewInit() - after any child component view started
+* ngAfterViewChecked() - after all child component view is done and checked
+* ngOnDestroy() - When Component is going to destroy
