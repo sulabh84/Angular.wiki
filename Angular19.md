@@ -103,4 +103,7 @@ https://www.youtube.com/watch?v=cnnSVnInBgw&list=PL7JmcZV0UQtVNlr8JrjNWzLPtVMjGH
 ### - Template Form and Validation
 ### - Reactive Form and Validation
 ### - Get Api Call Integration
-* sdfsd
+* <img width="401" height="275" alt="image" src="https://github.com/user-attachments/assets/cc58234c-6308-47b2-a043-83e687f78c19" />
+* First add provideHttpClient
+  - <img width="548" height="224" alt="image" src="https://github.com/user-attachments/assets/fac11e2a-7b82-427d-a566-3ee32e73fef4" />
+* <img width="914" height="418" alt="image" src="https://github.com/user-attachments/assets/725bfd5f-3943-49f4-ae29-a30949c4d1ac" />
