@@ -130,3 +130,5 @@ https://www.youtube.com/watch?v=cnnSVnInBgw&list=PL7JmcZV0UQtVNlr8JrjNWzLPtVMjGH
 * ngAfterViewChecked() - after all child component view is done and checked
 * ngOnDestroy() - When Component is going to destroy. Triggered when other component is loaded
 * <img width="1094" height="290" alt="image" src="https://github.com/user-attachments/assets/9ddadb74-bffe-4fe8-b392-b0d37c599ba2" />
+* ngAfterViewInit() can be used to see performance like how much time component took to load
+  - <img width="550" height="124" alt="image" src="https://github.com/user-attachments/assets/4ceb71bc-9839-4d37-a400-918e22ddeaa1" />
