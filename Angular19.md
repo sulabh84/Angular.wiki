@@ -123,9 +123,10 @@ https://www.youtube.com/watch?v=cnnSVnInBgw&list=PL7JmcZV0UQtVNlr8JrjNWzLPtVMjGH
 * By default Constructor will be executed first then life cycle events
 * <img width="1012" height="548" alt="image" src="https://github.com/user-attachments/assets/7994b9e2-7f1b-4dfa-b90f-d3a33ed50271" />
 * <img width="196" height="168" alt="image" src="https://github.com/user-attachments/assets/128949b6-ac48-4bdd-9076-5f666cba16cd" />
-* ngOnInit() - on initialization of the component
+* ngOnInit() - on initialization of the component. Usually we write Api calls
 * ngAfterContentInit() -  after external content like images load started
 * ngAfterContentChecked() - after external content fully loaded
 * ngAfterViewInit() - after any child component view started
 * ngAfterViewChecked() - after all child component view is done and checked
-* ngOnDestroy() - When Component is going to destroy
+* ngOnDestroy() - When Component is going to destroy. Triggered when other component is loaded
+
