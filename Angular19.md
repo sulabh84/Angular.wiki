@@ -1,4 +1,5 @@
 https://www.youtube.com/watch?v=ksablkcwKB0&list=PL7JmcZV0UQtVNlr8JrjNWzLPtVMjGH_Z2&index=1
+https://www.youtube.com/watch?v=cnnSVnInBgw&list=PL7JmcZV0UQtVNlr8JrjNWzLPtVMjGH_Z2&index=8
 
 ### - Initial 
 * Install nodeJs
@@ -98,4 +99,8 @@ https://www.youtube.com/watch?v=ksablkcwKB0&list=PL7JmcZV0UQtVNlr8JrjNWzLPtVMjGH
   - <img width="841" height="404" alt="image" src="https://github.com/user-attachments/assets/1d5675e6-3e5b-4aa3-9662-7c109020ea45" />
   - <img width="911" height="399" alt="image" src="https://github.com/user-attachments/assets/9c3f76a2-ffd6-4128-91c0-45de46fc4dda" />
 ### - Linked Signal (New in Angular 19) 
-* 
+### - Routing
+### - Template Form and Validation
+### - Reactive Form and Validation
+### - Get Api Call Integration
+* sdfsd
